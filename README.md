@@ -30,7 +30,35 @@ Outside of work I build things I can hold or host myself. Right now that is JFP-
         <a href="https://jf-1.duneify.com"><b>Website</b></a> &nbsp;·&nbsp;
         <a href="https://jf-1.duneify.com/#log">Build log</a> &nbsp;·&nbsp;
         <a href="https://jf-1.duneify.com/#join">Waitlist</a> &nbsp;·&nbsp;
-        <a href="https://github.com/AbbadonTRD/jf1">Repo</a>
+        <a href="https://github.com/AbbadonTRD/JFP-1">Repo</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## viebBook
+
+<table>
+  <tr>
+    <td width="48%" valign="top">
+      <a href="https://abbadontrd.github.io/vieBook-Updater-W11/"><img src="assets/viebook.webp" alt="viebBook for Windows"></a>
+    </td>
+    <td width="52%" valign="top">
+      <p>viebBook brings my beook school textbooks into a fast reader for Windows 11. It takes the books, exercises and notes from beook and adds study sets, an AI study helper that cites the chapter it answers from, and sync with my phone.</p>
+      <p>It keeps itself up to date, so improvements arrive on their own. The Windows app is built with Rust and Tauri 2; the macOS, iPhone and Android versions come from the same project.</p>
+      <table>
+        <tr><td><sub>FOR</sub></td><td>Windows 11</td></tr>
+        <tr><td><sub>READER</sub></td><td>beook books, exercises and notes, offline</td></tr>
+        <tr><td><sub>LEARNING</sub></td><td>Study sets, flash cards, scored mock exams</td></tr>
+        <tr><td><sub>AI</sub></td><td>Bring your own: Claude, ChatGPT or a local model</td></tr>
+        <tr><td><sub>SYNC</sub></td><td>iPhone and Android, paired by QR code</td></tr>
+        <tr><td><sub>STACK</sub></td><td>Rust, Tauri 2, WebView2</td></tr>
+      </table>
+      <p>
+        <a href="https://abbadontrd.github.io/vieBook-Updater-W11/"><b>Download</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/AbbadonTRD/vieBook-Updater-W11">Repo</a>
       </p>
     </td>
   </tr>
